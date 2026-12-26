@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+    <style>
+        .header{
+            background-color: darkslategray;
+            text-align: center;
+            color: aliceblue;
+        }
+        #about{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+            padding:20px;
+        }    
+        .para{
+            flex:1;
+        }
+        .image{
+            flex: 1;
+            text-align: center;
+        }
+        .image img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 1px solid black;
+        }
+        form button{
+            background-color: rgb(59, 168, 226);
+            color:white;
+            padding: 10px 30px;
+            border-radius: 5px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+        form button:hover{
+            background-color: blue;
+        }
+        form label{
+            font-weight: bold;
+        }
+        form input,form textarea{
+            width: 100%;
+        }
+        h2{
+            color:#120e58;
+            border-bottom: 2px solid black;
+            padding-bottom: 5px;
+        }
+        nav{
+            text-align: center;
+            padding: 15px;
+            border-bottom: 2px darkgray;
+            background-color: lightgrey;
+        }
+        nav a {
+            color: #120e58;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        nav a:hover{
+            color:blue
+        }
+    </style>
+</head>
+<body>
+        <div class="header">      
+        <br>     
+        <h1>ADYA SINGH</h1>
+        <p>First-Year B.Tech Student</p>
+        <p>I am learning HTML and CSS</p>
+        <br>
+        </div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>    
+    <div style="padding: 20px;">
+        <h2>About Me</h2>
+        <div id="about">
+        <div class="para">
+           <p>Hello! I am a first-year B.Tech student. I enjoy learning how websites are made, and I am currently learningthe basics of HTML and CSS. In my free time, I like painting, reading  and listening to music</p>
+        </div>
+        <div class="image">
+            <img src="https://thumbs.dreamstime.com/b/minimalist-female-avatar-dark-hair-profile-social-media-use-image-features-designed-as-picture-platforms-346328673.jpg" alt="photo">
+        </div>
+         </div>
+        <div id="skills"> 
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>GitHub</li>
+            <li>Problem Solving </li>
+        </ul>
+        </div>
+        <div id="contact">
+         <h2>Contact Me</h2>    
+         <form action="/submit">
+            
+            <label>Your Name</label><br>
+            <input type="text" name="name"
+            placeholder="Enter your name" size="50">
+            <br><br>
+            <label>Email</label><br>
+            <input type="email" name="email"
+            placeholder="Enter your email" size="50"><br><br>
+            <label>Age</label><br>
+            <input type="number" name="Age"
+            placeholder="Enter your Age" size="50"><br><br>
+            <label>Message</label><br>
+            <textarea name="message" rows="3" cols="40"
+            placeholder="Enter your message"></textarea>
+            <br><br>
+            <button type="submit">SEND</button>
+            
+         </form>
+        </div> 
+   </div>     
+</body>
+</html>
